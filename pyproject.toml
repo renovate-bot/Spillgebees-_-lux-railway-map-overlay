@@ -12,7 +12,7 @@ dev = [
     "basedpyright==1.40.2",
     "pre-commit",
     "pytest",
-    "ruff==0.17.3",
+    "ruff==0.17.6",
     "types-shapely>=2.1.0.20260728",
 ]
 

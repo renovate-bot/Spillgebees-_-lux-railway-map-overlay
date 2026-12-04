@@ -17,7 +17,7 @@ env:
   RENOVATE_VERSION: 44.264.1
   # keep in step with the ghcr.io/astral-sh/uv stage in scripts/Dockerfile
   # renovate: datasource=github-releases depName=astral-sh/uv
-  UV_VERSION: 0.13.7
+  UV_VERSION: 0.13.13
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
